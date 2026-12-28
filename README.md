@@ -41,8 +41,8 @@
  ### Activity
   
 <a href="https://github.com/RawSanj">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=rawsanj&count_private=true&show_icons=true&theme=vue&hide=contribs&border_radius=0&cache_seconds=21600" />
+  <img align="center" src="https://github-stats-extended.vercel.app/api?username=rawsanj&count_private=true&show_icons=true&theme=vue&hide=contribs&border_radius=0&cache_seconds=21600" />
 </a>
 <a href="https://github.com/RawSanj">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rawsanj&hide=html,css,shell,Batchfile,ApacheConf&layout=compact&langs_count=6&theme=vue&border_radius=0&cache_seconds=21600" />
+  <img align="center" src="https://github-stats-extended.vercel.app/api/top-langs/?username=rawsanj&hide=html,css,shell,Batchfile,ApacheConf&layout=compact&langs_count=6&theme=vue&border_radius=0&cache_seconds=21600" />
 </a>
